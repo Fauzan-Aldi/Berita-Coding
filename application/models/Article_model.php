@@ -65,10 +65,11 @@ class Article_model extends CI_Model
 		return $this->db->delete($this->_table, ['id' => $id]);
 	}
 
-    public function count(){
-        return $this->db->count_all($this->_table);
-    }
-
+   
+	public function count()
+{
+    return $this->db->count_all($this->_table);
+}
     public function rules()
     {
         return [
@@ -77,6 +78,7 @@ class Article_model extends CI_Model
                 'label' => 'Title',
                 'rules' => 'required|max_length[128]'
             ],
+
             [
                 'field' => 'draft',
                 'label' => 'Draft',
